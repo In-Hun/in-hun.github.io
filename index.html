@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="description" content="Inhun Lee — Ph.D. student researching cryptography, side-channel analysis, fault injection, and post-quantum cryptography." />
-  <meta name="theme-color" content="#8b0029" />
+  <meta name="theme-color" content="#100d0f" />
   <title>Inhun Lee | Homepage</title>
   <script>
     try {
-      document.documentElement.dataset.theme = localStorage.getItem("theme") === "dark" ? "dark" : "light";
+      document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";
     } catch (error) {
-      document.documentElement.dataset.theme = "light";
+      document.documentElement.dataset.theme = "dark";
     }
   </script>
   <link rel="stylesheet" href="assets/style.css" />
@@ -47,7 +47,7 @@
       </nav>
 
       <div class="header-actions">
-        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
           <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z" />
           </svg>
